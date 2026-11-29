@@ -6,7 +6,7 @@
 ---
 
 ### Skills & Knowledge
-- SQL Injection (Blind / UNION-based)
+- SQL Injection (UNION-based)
 - Automated Exploitation with `sqlmap`
 - Database Enumeration
 - HTTP Tamper Scripts / WAF Evasion
